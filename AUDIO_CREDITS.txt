@@ -134,3 +134,16 @@ https://nationalzoo.si.edu/animals/sand-cat
 https://animals.sandiegozoo.org/animals/fennec-fox
 https://animals.sandiegozoo.org/animals/capybara
 https://sdzsafaripark.org/animals/platypus
+
+D01 expansion: 10 additional sounds (2026-11-28)
+All additions CC0 1.0. Clips trimmed, mono, faded and volume normalized.
+seal: florianreichelt | https://freesound.org/people/florianreichelt/sounds/450751/ | CC0 1.0
+hyena: sounagix | https://freesound.org/people/sounagix/sounds/680844/ | CC0 1.0
+eagle: Kinoton | https://freesound.org/people/Kinoton/sounds/832476/ | CC0 1.0
+fox: qubodup | https://freesound.org/people/qubodup/sounds/854733/ | CC0 1.0
+guinea-fowl: scrumtoe | https://freesound.org/people/scrumtoe/sounds/157899/ | CC0 1.0
+bear: Nivatius | https://freesound.org/people/Nivatius/sounds/519599/ | CC0 1.0
+woodpecker: feastingfrog | https://freesound.org/people/feastingfrog/sounds/754225/ | CC0 1.0
+zebra: TheKingOfGeeks360 | https://freesound.org/people/TheKingOfGeeks360/sounds/850661/ | CC0 1.0
+parrot: Framefive | https://freesound.org/people/Framefive/sounds/128071/ | CC0 1.0
+kookaburra: Hanbaal | https://freesound.org/people/Hanbaal/sounds/181939/ | CC0 1.0
